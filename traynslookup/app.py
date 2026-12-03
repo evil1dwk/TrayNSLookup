@@ -23,11 +23,6 @@ class TrayNSLookupApp(QApplication):
         self.tray.show()
         self.tray.activated.connect(self._on_tray_activated)
 
-        self.tray.showMessage(
-            "Tray NSLookup", "Running in the system tray.\nLeft-click to open.",
-            QSystemTrayIcon.MessageIcon.Information, 3000
-        )
-
     def _build_tray_menu(self):
         menu = QMenu()
         open_action = QAction("Open", self)
